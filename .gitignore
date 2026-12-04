@@ -1,0 +1,98 @@
+# Credentials and machine-specific settings (keep shared rules and skills).
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+.pypirc
+.credentials/
+.secrets/
+.auth/
+.ollama/
+.penpot-cli/
+/.cline/settings.local.json
+/.cline/settings.json
+/.cline/mcp.json
+/.cline/mcp_settings.json
+/.mcp.json
+cline_mcp_settings.json
+*.local.json
+*.local.toml
+*.local.yaml
+*.local.yml
+storageState*.json
+credentials.json
+secrets.json
+token.json
+tokens.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+*.sqlite*
+
+# Dependencies, build outputs, caches and temporary files.
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+.npm-cache/
+.vite/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.playwright/
+.tmp/
+tmp/
+*.tmp
+*.swp
+*~
+.DS_Store
+*.tsbuildinfo
+playwright-report/
+test-results/
+coverage/
+dist/
+.coverage*
+*.log
+
+# Local session packets, generated drafts and visual runs; human-reviewed examples
+# live in examples/ (and projects/test-landing/), not in this output directory.
+.agent/
+/runs/
+.qa/
+.design/
+/design-data/
+*.penpot
+
+# Keep synthetic project sources and lockfiles. The Miceli customer design has
+# unverified contact details and third-party media rights; keep it local for now.
+/projects/miceli-from-design/
+
+# Local model weights/checkpoints and generated archives. For an approved fixture
+# add a narrow exception; Git ignore rules cannot filter by actual file size.
+*.gguf
+*.ggml
+*.safetensors
+*.ckpt
+*.onnx
+*.pt
+*.pth
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Local knowledge candidates, receipts and training exports
+/knowledge/private/
+/knowledge/exports/
+*.example.json
+*.review.json
+*.jsonl

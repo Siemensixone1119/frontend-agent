@@ -1,0 +1,3 @@
+### Phase 3 — Verification
+
+Re-check every finding adversarially before it becomes a plan: does the cited code actually exist at that line, does the criterion actually apply, is there a documented tradeoff that settles it, is it a duplicate of another finding. Apply the pinned canon's rules within the current user requirements. **One value, one finding**: the detector reports a hardcoded hex colour as B-1, or as DS-2a when the file already uses tokens; never file both. **Findings in generated output are filed against whatever generates it**, not against the generated file. Discarded findings are dropped silently; surviving ones carry their evidence into plans.

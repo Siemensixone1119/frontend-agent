@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Счётчик страниц</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <h1>Прочитано страниц</h1>
+        </header>
+        
+        <section class="counter-section" aria-label="Текущее количество">
+            <span role="status" aria-live="polite" id="count-display" class="count-value">0</span>
+        </section>
+
+        <div class="controls">
+            <button type="button" id="add-btn" class="btn btn-primary">
+                <span class="btn-icon" aria-hidden="true">+</span>
+                <span class="btn-text">Добавить</span>
+            </button>
+            
+            <button type="button" id="reset-btn" class="btn btn-secondary">
+                <span class="btn-icon" aria-hidden="true">↺</span>
+                <span class="btn-text">Сбросить</span>
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Прототип без сохранения данных</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

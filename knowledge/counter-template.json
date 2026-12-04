@@ -1,0 +1,12 @@
+{
+  "category": "accessibility",
+  "brief_design": "Счётчик прочитанных страниц: начать с нуля, прибавлять и сбрасывать без сохранения.",
+  "stack": "HTML, CSS и JavaScript без фреймворка.",
+  "architecture": "Состояние pageCount в памяти; оба обработчика вызывают updateDisplay.",
+  "code": "function updateDisplay() { countDisplay.textContent = pageCount; }",
+  "tests": "qa/check-counter.cjs: статус при загрузке, клик, Enter, сброс.",
+  "errors": "Обычные кнопки действий ошибочно обозначались как переключатели (см. README примера).",
+  "corrections": "Удалён aria-pressed; значение объявлено статусом; декоративные знаки скрыты через aria-hidden.",
+  "verified_result": "Chromium: статус 0 → 2 → 0, команда завершилась успешно. Это не полный аудит доступности.",
+  "evidence": ["examples/page-counter/README.md", "examples/page-counter/index.html", "examples/page-counter/app.js", "examples/page-counter/style.css", "qa/check-counter.cjs", "knowledge/evidence/counter.md"]
+}

@@ -1,0 +1,1 @@
+{"name":"frontend-quality-fixture","version":"1.0.0","private":true,"scripts":{"test":"playwright test","baseline":"playwright test visual --update-snapshots"},"devDependencies":{"@axe-core/playwright":"4.11.1","@playwright/test":"^1.65.2"}}
